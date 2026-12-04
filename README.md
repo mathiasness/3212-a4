@@ -34,7 +34,6 @@ Options: `-j N` runs N runs at a time (default 6). `RESULTS=<folder>` writes the
 | `04_episodes.ipynb` | Part 4: ten episodes, three decisions each |
 | `05_predictions.ipynb` | The Part 1 predictions checked, and the diagnostic experiment |
 | `requirements.txt` | Pinned package versions |
-| `CHANGES.md` | Changes from the Part 1 prediction sheet |
 | `train.log` | The log of our run of `python train.py all` |
 
 ## Results
