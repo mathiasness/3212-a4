@@ -1,0 +1,13 @@
+prediction,claim,result,verdict
+P1,DQN has a higher mean evaluation return than PPO at 100k steps,"Setting B at 100k: DQN 5.25, PPO 3.48",supported
+P2,DQN shows the larger variation across seeds (relative to its mean return),"coefficient of variation in B: DQN 0.35, PPO 0.30",supported
+P3,In B the paddle is positioned earlier and switches less; PPO's success drops less than DQN's,"larger lead in B: False; smaller |dx| in B: True; fewer switches in B: False; success change A to B: DQN +0.11, PPO +0.04",contradicted
+P4.1,Less waiting before FIRE after a lost life,"the serve is automatic, so there is no waiting",not testable
+P4.1b,Games with the same outcome are shorter in C,clearly shorter for both outcomes and both algorithms: False,contradicted
+P4.2,Fewer games cut at the step cap in C,"truncated share B 0.000, C 0.000",not testable
+P4.3,"Success and score not lower in C, and no give-up effect","clearly lower in C: {'DQN': [], 'PPO': []}",supported
+P5,DQN's gain from training to evaluation is larger than PPO's,"mean gain in B: DQN +2.39, PPO +0.26",supported
+P6,PPO has the lower failure rate in B and varies less across seeds,"failure DQN 0.83, PPO 0.92; sd of success over seeds DQN 0.15, PPO 0.07",contradicted
+S1,PPO starts moving RIGHT earlier than DQN when the ball falls to the right,"lead DQN 15.9, PPO 18.4 steps",supported
+S2,"With the ball rising, PPO keeps the paddle still more than DQN","paddle moves DQN 0.24, PPO 0.22; NOOP/FIRE DQN 0.48, PPO 0.42",contradicted
+S3,"Lined up under a falling ball, PPO waits and DQN keeps moving LEFT","NOOP/FIRE DQN 0.14, PPO 0.09; LEFT DQN 0.71, PPO 0.89; misses DQN 0.09, PPO 0.01",contradicted

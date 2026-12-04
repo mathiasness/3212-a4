@@ -1,0 +1,4 @@
+seed,score,ret,length,frames,lives_lost,truncated
+20000,0.0,0.0,115,585,5,False
+20001,0.0,0.0,115,525,5,False
+20002,0.0,0.0,115,673,5,False

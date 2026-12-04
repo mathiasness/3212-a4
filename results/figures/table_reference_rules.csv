@@ -1,0 +1,9 @@
+policy,eval,success,failure,score,lives_lost
+random,A,0.0,1.0,1.1,5.0
+random,B,0.0,1.0,1.23,5.0
+random,C,0.0,1.0,1.23,5.0
+random,D,0.0,1.0,1.03,5.0
+track,A,1.0,0.0,116.16,5.0
+track,B,1.0,0.0,55.12,5.0
+track,C,1.0,0.0,55.12,5.0
+track,D,0.9,0.1,30.54,5.0

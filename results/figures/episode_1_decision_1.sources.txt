@@ -1,0 +1,2 @@
+Made from these results (each run folder has its configuration in config.json and its logs):
+runs/PPO_B_learning_rate=0.001_s1

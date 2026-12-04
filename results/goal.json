@@ -1,0 +1,18 @@
+{
+ "goal": 16,
+ "luck": 0.05,
+ "policies": [
+  "random",
+  "NOOP",
+  "LEFT",
+  "RIGHT"
+ ],
+ "settings": [
+  "A",
+  "B"
+ ],
+ "seeds": [
+  30000,
+  30199
+ ]
+}

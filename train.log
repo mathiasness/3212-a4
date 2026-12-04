@@ -1,0 +1,45 @@
+success milestone G = 16
+30 runs, 6 at a time
+[Parallel(n_jobs=6)]: Using backend LokyBackend with 6 concurrent workers.
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)
+[Powered by Stella]
+[Parallel(n_jobs=6)]: Done   1 tasks      | elapsed:  6.9min
+[Parallel(n_jobs=6)]: Done   6 tasks      | elapsed:  7.4min
+[Parallel(n_jobs=6)]: Done  13 tasks      | elapsed: 18.3min
+[Parallel(n_jobs=6)]: Done  23 out of  30 | elapsed: 25.8min remaining:  7.8min
+[Parallel(n_jobs=6)]: Done  27 out of  30 | elapsed: 26.7min remaining:  3.0min
+[Parallel(n_jobs=6)]: Done  30 out of  30 | elapsed: 29.4min finished
+finished in 29 min
+                     mean       std  count
+algo learning_rate                        
+DQN  0.00001        3.728  0.925268      5
+     0.00010        6.492  1.198883      5
+     0.00100        2.980  1.341343      5
+PPO  0.00010        3.672  1.843291      5
+     0.00100        4.504  0.702481      5
+     0.01000        1.280  0.768375      5 
+chosen: {'DQN': 0.0001, 'PPO': 0.001}
+100 runs, 6 at a time
+[Parallel(n_jobs=6)]: Using backend LokyBackend with 6 concurrent workers.
+[Parallel(n_jobs=6)]: Done   1 tasks      | elapsed:   24.3s
+[Parallel(n_jobs=6)]: Done   6 tasks      | elapsed:   49.5s
+[Parallel(n_jobs=6)]: Done  13 tasks      | elapsed:  2.9min
+[Parallel(n_jobs=6)]: Done  20 tasks      | elapsed: 12.1min
+[Parallel(n_jobs=6)]: Done  29 tasks      | elapsed: 29.9min
+[Parallel(n_jobs=6)]: Done  38 tasks      | elapsed: 39.9min
+[Parallel(n_jobs=6)]: Done  49 tasks      | elapsed: 49.4min
+[Parallel(n_jobs=6)]: Done  60 tasks      | elapsed: 52.0min
+[Parallel(n_jobs=6)]: Done  73 tasks      | elapsed: 65.1min
+[Parallel(n_jobs=6)]: Done  86 tasks      | elapsed: 76.3min
+[Parallel(n_jobs=6)]: Done 100 out of 100 | elapsed: 89.1min finished
+finished in 89 min

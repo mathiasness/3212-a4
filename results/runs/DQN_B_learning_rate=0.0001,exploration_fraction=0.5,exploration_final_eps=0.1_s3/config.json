@@ -1,0 +1,50 @@
+{
+ "algo": "DQN",
+ "setting": "B",
+ "seed": 3,
+ "game_seeds": "300..300",
+ "hp": {
+  "buffer_size": 100000,
+  "learning_starts": 10000,
+  "batch_size": 32,
+  "gamma": 0.99,
+  "train_freq": 4,
+  "target_update_interval": 1000,
+  "exploration_fraction": 0.5,
+  "exploration_final_eps": 0.1,
+  "learning_rate": 0.0001
+ },
+ "net": [
+  256,
+  256
+ ],
+ "activation": "ReLU",
+ "n_envs": 1,
+ "budget": 500000,
+ "steps": 500000,
+ "updates": 122500,
+ "minutes": 7.663158798217774,
+ "validation_minutes": 0.5113907098770142,
+ "parallel_runs": 6,
+ "env": {
+  "sticky": 0.25,
+  "frameskip": 4,
+  "stack": 4,
+  "max_steps": 10000,
+  "noop_max": 30,
+  "paddle_range": [
+   55,
+   191
+  ],
+  "life_loss_ends_training_episode": true
+ },
+ "python": "3.14.4",
+ "numpy": "2.4.6",
+ "torch": "2.14.1+cpu",
+ "gymnasium": "1.4.0",
+ "ale_py": "0.12.1",
+ "sb3": "2.9.2",
+ "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+ "cpu": "",
+ "cores": 32
+}

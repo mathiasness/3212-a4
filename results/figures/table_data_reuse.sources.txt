@@ -1,0 +1,16 @@
+Made from these results (each run folder has its configuration in config.json and its logs):
+runs/PPO_B_learning_rate=0.001,n_epochs=10_s0
+runs/PPO_B_learning_rate=0.001,n_epochs=10_s1
+runs/PPO_B_learning_rate=0.001,n_epochs=10_s2
+runs/PPO_B_learning_rate=0.001,n_epochs=10_s3
+runs/PPO_B_learning_rate=0.001,n_epochs=10_s4
+runs/PPO_B_learning_rate=0.001,n_epochs=1_s0
+runs/PPO_B_learning_rate=0.001,n_epochs=1_s1
+runs/PPO_B_learning_rate=0.001,n_epochs=1_s2
+runs/PPO_B_learning_rate=0.001,n_epochs=1_s3
+runs/PPO_B_learning_rate=0.001,n_epochs=1_s4
+runs/PPO_B_learning_rate=0.001_s0
+runs/PPO_B_learning_rate=0.001_s1
+runs/PPO_B_learning_rate=0.001_s2
+runs/PPO_B_learning_rate=0.001_s3
+runs/PPO_B_learning_rate=0.001_s4

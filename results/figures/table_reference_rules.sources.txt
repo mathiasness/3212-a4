@@ -1,0 +1,9 @@
+Made from these results (each run folder has its configuration in config.json and its logs):
+reference/random_A.csv
+reference/random_B.csv
+reference/random_C.csv
+reference/random_D.csv
+reference/track_A.csv
+reference/track_B.csv
+reference/track_C.csv
+reference/track_D.csv

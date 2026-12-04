@@ -1,0 +1,50 @@
+{
+ "algo": "PPO",
+ "setting": "B",
+ "seed": 2,
+ "game_seeds": "200..207",
+ "hp": {
+  "n_steps": 125,
+  "batch_size": 250,
+  "n_epochs": 4,
+  "gamma": 0.9,
+  "gae_lambda": 0.95,
+  "clip_range": 0.1,
+  "ent_coef": 0.01,
+  "vf_coef": 0.5,
+  "learning_rate": 0.001
+ },
+ "net": [
+  256,
+  256
+ ],
+ "activation": "ReLU",
+ "n_envs": 8,
+ "budget": 500000,
+ "steps": 500000,
+ "updates": 8000,
+ "minutes": 3.8051741480827332,
+ "validation_minutes": 0.45745544830958046,
+ "parallel_runs": 6,
+ "env": {
+  "sticky": 0.25,
+  "frameskip": 4,
+  "stack": 4,
+  "max_steps": 10000,
+  "noop_max": 30,
+  "paddle_range": [
+   55,
+   191
+  ],
+  "life_loss_ends_training_episode": true
+ },
+ "python": "3.14.4",
+ "numpy": "2.4.6",
+ "torch": "2.14.1+cpu",
+ "gymnasium": "1.4.0",
+ "ale_py": "0.12.1",
+ "sb3": "2.9.2",
+ "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+ "cpu": "",
+ "cores": 32
+}

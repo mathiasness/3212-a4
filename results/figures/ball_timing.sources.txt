@@ -1,0 +1,11 @@
+Made from these results (each run folder has its configuration in config.json and its logs):
+runs/DQN_B_learning_rate=0.0001_s0
+runs/DQN_B_learning_rate=0.0001_s1
+runs/DQN_B_learning_rate=0.0001_s2
+runs/DQN_B_learning_rate=0.0001_s3
+runs/DQN_B_learning_rate=0.0001_s4
+runs/PPO_B_learning_rate=0.001_s0
+runs/PPO_B_learning_rate=0.001_s1
+runs/PPO_B_learning_rate=0.001_s2
+runs/PPO_B_learning_rate=0.001_s3
+runs/PPO_B_learning_rate=0.001_s4
